@@ -1,0 +1,48 @@
+{
+  "id": "silver",
+  "version": "1.0.0-beta.1",
+  "payloadVersion": "1.0.0",
+  "mods": "Mods",
+  "platform": "proton",
+  "settings": {},
+  "identity": "mod.manifest",
+  "game": "Kingdom Come Deliverance II",
+  "title": "Silver Tables",
+  "repo": "Kingdom-Come-Deliverance-II-Silver-Tables",
+  "slug": "Silver-Tables",
+  "app": "1771300",
+  "folder": "silvertables",
+  "process": [
+    "KingdomCome.exe"
+  ],
+  "folders": [
+    "Kingdom Come Deliverance II",
+    "Kingdom Come Deliverance 2"
+  ],
+  "markers": [
+    "Bin/Win64MasterMasterSteamPGO/KingdomCome.exe",
+    "Data/Tables.pak",
+    "Data/Scripts.pak"
+  ],
+  "topics": [
+    "kingdom-come-deliverance-ii",
+    "game-mod",
+    "modding",
+    "rpg",
+    "kcd2",
+    "lua",
+    "dice"
+  ],
+  "build": "1.4-13499 • English",
+  "description": "Kingdom Come Deliverance II | Silver Tables | Play ten scheduled opponents across eight tavern venues for 500, 1,000, 2,500 or 5,000 groschen. Meet opponents with starting purses and weighted dice.",
+  "features": "Play ten scheduled opponents across eight tavern venues for 500, 1,000, 2,500 or 5,000 groschen. Meet opponents with starting purses and weighted dice.",
+  "dependency": "Native KCD II PAKs rebuilt from your game at install time. Default load order required.",
+  "first": "Use the no-badge option for the four 4,000-point games. The challenger needs funds. See Tavern-guide.txt for hours and top bets. Try Severin at the Emperor Charles around 20:00.",
+  "conflict": "Overrides dice boards, schedules, dialogue and AI tables. Remove The Dicer’s Guild before any change and reinstall it afterwards with Silver Tables 1.1.0.",
+  "coop": "Single-player game.",
+  "saves": "Try a duplicate existing save. Money, badges and inventory changes can persist.",
+  "limits": "NPCs can be interrupted. Starting a fresh game may refresh old inventories. The engine picks dice from available items.",
+  "plan": "Verify both regions, wallets and badge challenges on fresh and existing saves.",
+  "change": "Play ten scheduled opponents across eight tavern venues for 500, 1,000, 2,500 or 5,000 groschen. Meet opponents with starting purses and weighted dice.",
+  "unique": "<modid>silvertables</modid>"
+}

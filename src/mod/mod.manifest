@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kcd_mod>
+  <info>
+    <name>Silver Tables</name>
+    <modid>silvertables</modid>
+    <description>Four higher cash wagers and ten dedicated tavern opponents in Trosky and Kuttenberg. English, build 1.4.</description>
+    <author>Codex</author>
+    <version>1.0.0</version>
+  </info>
+</kcd_mod>

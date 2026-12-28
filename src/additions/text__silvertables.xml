@@ -1,0 +1,142 @@
+<Table>
+  <Row>
+    <Cell>ui_silvertables_muz_stmerchant</Cell>
+    <Cell>Merchants!</Cell>
+    <Cell>Merchants!</Cell>
+  </Row>
+  <Row>
+    <Cell>ui_silvertables_muz_stburgher</Cell>
+    <Cell>Burghers!</Cell>
+    <Cell>Burghers!</Cell>
+  </Row>
+  <Row>
+    <Cell>ui_silvertables_muz_stmint</Cell>
+    <Cell>Mintmasters!</Cell>
+    <Cell>Mintmasters!</Cell>
+  </Row>
+  <Row>
+    <Cell>ui_silvertables_muz_stmagnate</Cell>
+    <Cell>Magnates!</Cell>
+    <Cell>Magnates!</Cell>
+  </Row>
+  <Row>
+    <Cell>ui_silvertables_zena_stmerchant</Cell>
+    <Cell>Merchants!</Cell>
+    <Cell>Merchants!</Cell>
+  </Row>
+  <Row>
+    <Cell>ui_silvertables_zena_stburgher</Cell>
+    <Cell>Burghers!</Cell>
+    <Cell>Burghers!</Cell>
+  </Row>
+  <Row>
+    <Cell>ui_silvertables_zena_stmint</Cell>
+    <Cell>Mintmasters!</Cell>
+    <Cell>Mintmasters!</Cell>
+  </Row>
+  <Row>
+    <Cell>ui_silvertables_zena_stmagnate</Cell>
+    <Cell>Magnates!</Cell>
+    <Cell>Magnates!</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_BERTA_uiName</Cell>
+    <Cell>Dicer Berta</Cell>
+    <Cell>Dicer Berta</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_BERTA_fullName</Cell>
+    <Cell>Dicer Berta</Cell>
+    <Cell>Dicer Berta</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_OTIK_uiName</Cell>
+    <Cell>Dicer Otik</Cell>
+    <Cell>Dicer Otik</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_OTIK_fullName</Cell>
+    <Cell>Dicer Otik</Cell>
+    <Cell>Dicer Otik</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_VITEK_uiName</Cell>
+    <Cell>Dicer Vitek</Cell>
+    <Cell>Dicer Vitek</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_VITEK_fullName</Cell>
+    <Cell>Dicer Vitek</Cell>
+    <Cell>Dicer Vitek</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_BLAZEK_uiName</Cell>
+    <Cell>Dicer Blazek</Cell>
+    <Cell>Dicer Blazek</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_BLAZEK_fullName</Cell>
+    <Cell>Dicer Blazek</Cell>
+    <Cell>Dicer Blazek</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_RADEK_uiName</Cell>
+    <Cell>Dicer Radek</Cell>
+    <Cell>Dicer Radek</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_RADEK_fullName</Cell>
+    <Cell>Dicer Radek</Cell>
+    <Cell>Dicer Radek</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_KRYSTOF_uiName</Cell>
+    <Cell>Dicer Krystof</Cell>
+    <Cell>Dicer Krystof</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_KRYSTOF_fullName</Cell>
+    <Cell>Dicer Krystof</Cell>
+    <Cell>Dicer Krystof</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_LIDA_uiName</Cell>
+    <Cell>Dicer Lida</Cell>
+    <Cell>Dicer Lida</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_LIDA_fullName</Cell>
+    <Cell>Dicer Lida</Cell>
+    <Cell>Dicer Lida</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_HAVEL_uiName</Cell>
+    <Cell>Dicer Havel</Cell>
+    <Cell>Dicer Havel</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_HAVEL_fullName</Cell>
+    <Cell>Dicer Havel</Cell>
+    <Cell>Dicer Havel</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_MIKULAS_uiName</Cell>
+    <Cell>Dicer Mikulas</Cell>
+    <Cell>Dicer Mikulas</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_MIKULAS_fullName</Cell>
+    <Cell>Dicer Mikulas</Cell>
+    <Cell>Dicer Mikulas</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_SEVERIN_uiName</Cell>
+    <Cell>Dicer Severin</Cell>
+    <Cell>Dicer Severin</Cell>
+  </Row>
+  <Row>
+    <Cell>char_SILVERTABLES_SEVERIN_fullName</Cell>
+    <Cell>Dicer Severin</Cell>
+    <Cell>Dicer Severin</Cell>
+  </Row>
+</Table>

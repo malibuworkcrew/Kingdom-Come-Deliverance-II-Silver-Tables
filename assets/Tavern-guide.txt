@@ -1,0 +1,32 @@
+SILVER TABLES     /     Kingdom Come Deliverance II     /     1.4     /     English
+
+Choose a game without badges. The usual games remain available. The four
+additional games use the Courtiers rules (4,000 points). Your opponent needs
+the stake in their purse for a game to appear. Henry needs it to start play.
+
+Merchants 500    Burghers 1,000    Mintmasters 2,500    Magnates 5,000
+
+DICERS                VENUE                              HOURS          TOP BET
+Dicer Berta           Troskowitz                         17:00-21:00        500
+Dicer Otik            Tachov                             18:00-22:00      1,000
+Dicer Vitek           Zhelejov Wagoners' Inn             18:00-23:00      2,500
+Dicer Blazek          Grund                              17:00-22:00      1,000
+Dicer Radek           Grund                              19:00-23:00      1,000
+Dicer Krystof         All Saints Tavern                  14:00-19:00      2,500
+Dicer Lida            Hangman's Halter Tavern            18:00-23:00      2,500
+Dicer Havel           Iron Eagle                         17:00-22:00      5,000
+Dicer Mikulas         The Emperor Charles Tavern         14:00-19:00      2,500
+Dicer Severin         The Emperor Charles Tavern         19:00-23:00      5,000
+
+The first three are in Trosky. Grund and Kuttenberg are in the second region.
+The times are scheduled hours. Allow for walking, interruptions and occupied
+seats. Mikulas plays at the lower table in the Emperor Charles. For the largest
+wager, look for Severin at the main table there around 20:00.
+
+The mod gives existing local residents individual names, scheduled games,
+weighted dice and a starting purse on arrival at the challenger seat. The
+purse and dice are replenished up to their targets on the first seat entry
+of each game day per session. Restarting the game resets this daily limit.
+Winnings or losses change the available games. Regulars still play outside
+the scheduled hours. No console, mod loader, new playthrough or DLC quest
+is required to enter the games.
