@@ -1,12 +1,12 @@
 # Silver Tables
 
-**Kingdom Come Deliverance II** · v1.0.0-beta.1 · 1.4-13499 • English
+**Kingdom Come Deliverance II** · v1.1.0-beta.1 · 1.4-13499 • English
 
-[**Download this release**](../../releases/tag/v1.0.0-beta.1) · [Latest downloads](../../releases) · [Change history](CHANGELOG.md) · [Report an issue](../../issues/new/choose)
+[**Download this release**](../../releases/tag/v1.1.0-beta.1) · [Latest downloads](../../releases) · [Change history](CHANGELOG.md) · [Report an issue](../../issues/new/choose)
 
 **Experimental prerelease**
 
-Play ten scheduled opponents across eight tavern venues for 500, 1,000, 2,500 or 5,000 groschen. Meet opponents with starting purses and weighted dice.
+Play ten scheduled opponents across eight tavern venues for 500, 1,000, 2,500 or 5,000 groschen. Add purse refills, weighted sets and badges for both seats.
 
 ## First steps in the game
 
@@ -24,11 +24,11 @@ Open the included guides locally after extracting the ZIP. [Tavern guide](assets
 
 ## Windows
 
-1. Close the game. Under Releases → Assets download **Silver-Tables-v1.0.0-beta.1.zip** and choose Extract All. Keep the entire extracted folder together outside the game.
+1. Close the game. Under Releases → Assets download **Silver-Tables-v1.1.0-beta.1.zip** and choose Extract All. Keep the entire extracted folder together outside the game.
 2. Double-click `Install.cmd`. If Python is missing, the launcher can offer a per-user installation through Windows Package Manager.
 3. Check that setup reports success. If asked to choose an installation, select the game folder containing `Bin/Win64MasterMasterSteamPGO/KingdomCome.exe`. Drag that folder onto the installer to specify it directly.
 
-To check the download in PowerShell use `Get-FileHash ".\Silver-Tables-v1.0.0-beta.1.zip" -Algorithm SHA256`. Compare the full digest with the accompanying .sha256 file.
+To check the download in PowerShell use `Get-FileHash ".\Silver-Tables-v1.1.0-beta.1.zip" -Algorithm SHA256`. Compare the full digest with the accompanying .sha256 file.
 
 ### Linux and macOS
 
@@ -40,7 +40,12 @@ From the extracted folder run `sh ./Install.sh "/full/path/to/target"`. Remove w
 
 Edit `config/settings.json` before the first installation. On subsequent runs the saved copy at `~/.game-mod-settings/silver/settings.json` takes priority. The tilde means your user folder. Edit that file while the game is closed and run setup again. To apply a new configuration explicitly, run `.\Install.cmd --config ".\config\settings.json"` from PowerShell. Use JSON values and double quotes for text. Invalid values cancel setup. Switch a feature off with `false` where offered. Guides show default values.
 
-This build is one linked patch. Its tables and content depend on one another. To disable it, uninstall the entire patch. The settings file is empty in this version.
+| Setting | Default | Allowed | Effect |
+|---|---|---|---|
+| `purses` | `true` | true, false | Top up short purses at runtime. |
+| `badges` | `true` | true, false | Replenish tin, silver and gold badges for both players. |
+| `dice` | `true` | true, false | Replenish weighted dice at runtime. |
+| `spawnSets` | `true` | true, false | Add weighted sets to inventory presets at spawn. Turn off with dice to disable both paths. |
 
 ## Upgrade or remove
 
@@ -67,4 +72,4 @@ Offline checks include source and configuration validation, ZIP verification, an
 
 Created with AI assistance. Original code is MIT licensed. The code license excludes artwork, audio, game content, trademarks and third-party tools. Included original media is supplied for use with this mod. Assets referenced by game ID come from the player’s installation. [Game community](https://steamcommunity.com/app/1771300/discussions/) · [License](LICENSE)
 
-From a source checkout run `python -B -m unittest discover -s tests` and `python scripts/pack.py v1.0.0-beta.1`. The ZIP and checksum appear in `dist`. Install from the player ZIP for generated content. See [maintenance notes](MAINTAINING.md).
+From a source checkout run `python -B -m unittest discover -s tests` and `python scripts/pack.py v1.1.0-beta.1`. The ZIP and checksum appear in `dist`. Install from the player ZIP for generated content. See [maintenance notes](MAINTAINING.md).

@@ -1,13 +1,14 @@
 {
-  "assets/Tavern-guide.txt": "dbc5717bbe3beca0962582cc40e29e7d46c584fda3fccaa5419042d1c03fe5a9",
-  "config/settings.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "assets/Tavern-guide.txt": "ca3cfdccb7a81af76327cfb896065df1397b985c802db9dcafa1769fac0d8384",
+  "config/settings.json": "d828c0909aa90166f2415038112fa1cea0f8e41bfacdfebe4d198f1122616048",
   "scripts/manage.py": "240bb6caef7b6c746679734bb4d0d795c74173938f80e280a8f01f2cb8e8934b",
   "scripts/manifest.py": "809394c6a78128df77f65f7cfcc98cde0b8309827c10f0643bd1fad5d367476a",
   "scripts/pack.py": "1983beae8f9e9286858195113f2a6315b2ee669aad37ed9f56e9ab321788331c",
   "scripts/start.ps1": "56c8dd7cbd0b395d99b1711a496020aea9d7ef74838c7a49fc1ad5f4e2fea203",
   "src/additions/Libs/Tables/rpg/soul__silvertables.xml": "1b0700d5575c8bc37597d3a3398dd7881417a3c6dddc146c48087c36b48b30e3",
   "src/additions/Libs/Tables/skald/skald_character__silvertables.xml": "edf87301889f54effdb99aaf15aae409dcfee431f6f05ed7951408f4d6662438",
+  "src/additions/Scripts/Mods/silvertables.lua": "5e9728a9d870181c049d276da9b68777fc986ba5d37c6deab947edac97c289e5",
   "src/additions/text__silvertables.xml": "5bc794c1acd79f458928211903080e5fc4d35b3469c7e835b4e7f8b677518af7",
-  "src/changes.json": "8498098e299fb0c845c7f4f6c56d874e551622f511a38e6eb1657cc419b8bdb7",
-  "src/mod/mod.manifest": "a8b01c12a5f183e51ef64c24031dec5e1b57c710a9fc628fbba32ed703e2fde1"
+  "src/changes.json": "ae9d276fb715aa45c8294bdde4ce04243d87fe33dcf9c32860d6cbb782f88864",
+  "src/mod/mod.manifest": "befb9e0b257069d72c53313dda50ed8f7433701c492c461edec855884eb1588b"
 }

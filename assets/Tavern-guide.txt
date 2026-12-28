@@ -23,10 +23,27 @@ The times are scheduled hours. Allow for walking, interruptions and occupied
 seats. Mikulas plays at the lower table in the Emperor Charles. For the largest
 wager, look for Severin at the main table there around 20:00.
 
-The mod gives existing local residents individual names, scheduled games,
-weighted dice and a starting purse on arrival at the challenger seat. The
-purse and dice are replenished up to their targets on the first seat entry
-of each game day per session. Restarting the game resets this daily limit.
-Winnings or losses change the available games. Regulars still play outside
-the scheduled hours. No console, mod loader, new playthrough or DLC quest
-is required to enter the games.
+VERSION 1.1.0
+A native wallet check runs on both seats. Asking at the dice board or
+speaking to a seated player also checks supplies for that game. The mod
+tops purses up to the listed player's starting budget when short. The
+regulars get a 350-groschen minimum when challenged so they can cover all
+standard badge bets. Henry's cash is untouched. Top-ups can make repeat
+games more profitable, and items and money can persist in saves.
+
+Opponents get enough weighted dice for six slots. The ten Silver Tables
+players and twelve original dicers have individual sets. Eleven regulars
+with dedicated inventories get their sets at spawn as well. Other opponents
+get one of six sets. Extra dice a character owns remain in the pool.
+The engine chooses the roll from that inventory. Henry keeps his own dice.
+
+At the board Henry and his opponent receive four different badges in each
+of tin, silver and gold, replenished when missing. They include Headstart,
+Resurrection, Might and Fortune. You must choose a badge game to use one.
+The four additional wagers are under the no-badge option.
+
+If testing an old save, leave any open dialogue and use the board itself
+at Zhelejov Wagoners' Inn with Vitek seated around 19:00. Choose no badges
+and look for Mintmasters (2,500). The game log can show purse changes in
+tenths of a groschen under [Silver Tables 1.1]. A purse of 27500 is 2750.
+All ten schedules and the 4,000-point score goals are unchanged.

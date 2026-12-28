@@ -1,1 +1,6 @@
-{}
+{
+  "purses": true,
+  "badges": true,
+  "dice": true,
+  "spawnSets": true
+}
